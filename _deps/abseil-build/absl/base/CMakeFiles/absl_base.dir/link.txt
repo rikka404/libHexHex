@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_base.a CMakeFiles/absl_base.dir/internal/cycleclock.cc.obj CMakeFiles/absl_base.dir/internal/spinlock.cc.obj CMakeFiles/absl_base.dir/internal/sysinfo.cc.obj CMakeFiles/absl_base.dir/internal/thread_identity.cc.obj CMakeFiles/absl_base.dir/internal/unscaledcycleclock.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_base.a

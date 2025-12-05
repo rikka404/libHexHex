@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_civil_time.a CMakeFiles/absl_civil_time.dir/internal/cctz/src/civil_time_detail.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_civil_time.a

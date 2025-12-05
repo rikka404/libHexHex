@@ -1,0 +1,3 @@
+E:\CMake\bin\cmake.exe -E rm -f CMakeFiles\hexhex_unittests.dir/objects.a
+C:\Ddisk\mingw64\bin\ar.exe qc CMakeFiles\hexhex_unittests.dir/objects.a @CMakeFiles\hexhex_unittests.dir\objects1.rsp
+C:\Ddisk\mingw64\bin\c++.exe -Wl,--whole-archive CMakeFiles\hexhex_unittests.dir/objects.a -Wl,--no-whole-archive -o ..\build\hexhex_unittests.exe -Wl,--out-implib,..\build\lib\libhexhex_unittests.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\hexhex_unittests.dir\linkLibs.rsp

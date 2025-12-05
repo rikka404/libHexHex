@@ -30,6 +30,18 @@ project (HexHexSuperproject
     )
 set(CMAKE_CXX_STANDARD 20)
 
+# 在项目的CMakeLists.txt中添加
+if(MINGW)
+    # 为所有目标添加大对象支持
+    add_compile_options("-Wa,-mbig-obj")
+    
+    # 特别为OpenVolumeMesh目标添加
+    if(TARGET OpenVolumeMesh)
+        target_compile_options(OpenVolumeMesh PRIVATE "-Wa,-mbig-obj")
+        target_compile_options(OpenVolumeMesh PRIVATE "-O1")
+    endif()
+endif()
+
 if( ${CMAKE_SOURCE_DIR} STREQUAL ${CMAKE_CURRENT_SOURCE_DIR} )
     set(HEXHEX_STANDALONE_BUILD TRUE)
     message("Configuring HexHex as standalone project...")

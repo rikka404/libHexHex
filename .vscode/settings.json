@@ -1,0 +1,12 @@
+{
+    // Use CMake compile_commands so IntelliSense matches the real build
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/mytools/build/compile_commands.json",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/OVMbuild/src",
+        "${workspaceFolder}/OVMbuild/Build/src",
+        "${workspaceFolder}/external/OpenVolumeMesh/src",
+        "${workspaceFolder}/external/timekeeper/src",
+        "${workspaceFolder}/external"
+    ]
+}

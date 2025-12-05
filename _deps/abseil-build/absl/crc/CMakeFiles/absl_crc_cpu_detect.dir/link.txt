@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_crc_cpu_detect.a CMakeFiles/absl_crc_cpu_detect.dir/internal/cpu_detect.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_crc_cpu_detect.a

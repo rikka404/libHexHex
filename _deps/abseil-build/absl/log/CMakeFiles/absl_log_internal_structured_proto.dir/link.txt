@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_log_internal_structured_proto.a CMakeFiles/absl_log_internal_structured_proto.dir/internal/structured_proto.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_log_internal_structured_proto.a

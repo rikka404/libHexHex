@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_flags_private_handle_accessor.a CMakeFiles/absl_flags_private_handle_accessor.dir/internal/private_handle_accessor.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_flags_private_handle_accessor.a

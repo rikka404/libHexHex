@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_scoped_set_env.a CMakeFiles/absl_scoped_set_env.dir/internal/scoped_set_env.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_scoped_set_env.a

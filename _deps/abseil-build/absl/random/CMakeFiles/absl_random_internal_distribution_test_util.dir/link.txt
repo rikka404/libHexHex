@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_random_internal_distribution_test_util.a CMakeFiles/absl_random_internal_distribution_test_util.dir/internal/chi_square.cc.obj CMakeFiles/absl_random_internal_distribution_test_util.dir/internal/distribution_test_util.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_random_internal_distribution_test_util.a

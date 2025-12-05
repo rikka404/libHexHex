@@ -1,0 +1,15 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=git
+command=E:/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;E:/libHexHex/_deps/timekeeper-subbuild/timekeeper-populate-prefix/tmp/timekeeper-populate-gitclone.cmake
+source_dir=E:/libHexHex/external/timekeeper
+work_dir=E:/libHexHex/external
+repository=https://github.com/cgg-bern/libTimekeeper
+remote=origin
+init_submodules=TRUE
+recurse_submodules=--recursive
+submodules=
+CMP0097=NEW
+      

@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_status.a CMakeFiles/absl_status.dir/internal/status_internal.cc.obj CMakeFiles/absl_status.dir/status.cc.obj CMakeFiles/absl_status.dir/status_payload_printer.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_status.a

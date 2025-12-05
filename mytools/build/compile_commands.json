@@ -1,0 +1,8 @@
+[
+{
+  "directory": "E:/libHexHex/mytools/build",
+  "command": "C:\\Ddisk\\mingw64\\bin\\c++.exe  @CMakeFiles/tetgen2ovm.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles\\tetgen2ovm.dir\\src\\tetgen2ovm.cpp.obj -c E:\\libHexHex\\mytools\\src\\tetgen2ovm.cpp",
+  "file": "E:/libHexHex/mytools/src/tetgen2ovm.cpp",
+  "output": "CMakeFiles/tetgen2ovm.dir/src/tetgen2ovm.cpp.obj"
+}
+]

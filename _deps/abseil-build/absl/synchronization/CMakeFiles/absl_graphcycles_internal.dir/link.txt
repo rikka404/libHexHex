@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_graphcycles_internal.a CMakeFiles/absl_graphcycles_internal.dir/internal/graphcycles.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_graphcycles_internal.a

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/CMakeFiles/json-populate"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/CMakeFiles/json-populate.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/CMakeFiles/json-populate-complete.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-build.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-configure.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-download.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-install.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-mkdir.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-patch_disconnected.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-test.rule"
+		},
+		{
+			"file" : "E:/libHexHex/_deps/json-subbuild/json-populate-prefix/src/json-populate-stamp/json-populate-update_disconnected.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"json-populate"
+		],
+		"name" : "json-populate"
+	}
+}

@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_random_distributions.a CMakeFiles/absl_random_distributions.dir/discrete_distribution.cc.obj CMakeFiles/absl_random_distributions.dir/gaussian_distribution.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_random_distributions.a

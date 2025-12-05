@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_raw_logging_internal.a CMakeFiles/absl_raw_logging_internal.dir/internal/raw_logging.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_raw_logging_internal.a

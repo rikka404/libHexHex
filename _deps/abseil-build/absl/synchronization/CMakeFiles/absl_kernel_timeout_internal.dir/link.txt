@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_kernel_timeout_internal.a CMakeFiles/absl_kernel_timeout_internal.dir/internal/kernel_timeout.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_kernel_timeout_internal.a

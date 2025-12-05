@@ -1,0 +1,1 @@
+-I"E:/OpenVolumeMesh/build/_deps/googletest-src/googlemock/include" -I"E:/OpenVolumeMesh/build/_deps/googletest-src/googlemock" -isystem "E:/OpenVolumeMesh/build/_deps/googletest-src/googletest/include" -isystem "E:/OpenVolumeMesh/build/_deps/googletest-src/googletest"

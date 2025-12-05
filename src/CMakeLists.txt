@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.25 FATAL_ERROR)
 cmake_policy(VERSION 3.25.0)
 
+if(MSVC)
+    add_compile_options("/utf-8")
+    add_compile_options("/Od")  # 禁用所有优化
+endif()
+
+
 project (HexHex
     VERSION 0.5.0
     LANGUAGES CXX C

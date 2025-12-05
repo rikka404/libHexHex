@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_utf8_for_code_point.a CMakeFiles/absl_utf8_for_code_point.dir/internal/utf8_for_code_point.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_utf8_for_code_point.a

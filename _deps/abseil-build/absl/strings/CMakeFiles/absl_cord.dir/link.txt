@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_cord.a CMakeFiles/absl_cord.dir/cord.cc.obj CMakeFiles/absl_cord.dir/cord_analysis.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_cord.a

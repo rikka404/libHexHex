@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_decode_rust_punycode.a CMakeFiles/absl_decode_rust_punycode.dir/internal/decode_rust_punycode.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_decode_rust_punycode.a

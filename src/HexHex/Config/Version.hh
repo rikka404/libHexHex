@@ -1,0 +1,7 @@
+#pragma once
+
+#define  HEXHEX_VERSION "0.5.0"
+#define  HEXHEX_VERSION_MAJOR 0
+#define  HEXHEX_VERSION_MINOR 5
+#define  HEXHEX_VERSION_PATCH 0
+

@@ -1,0 +1,1 @@
+-I"E:/libHexHex/_deps/googletest-src/googlemock/include" -I"E:/libHexHex/_deps/googletest-src/googlemock" -isystem "E:/libHexHex/_deps/googletest-src/googletest/include" -isystem "E:/libHexHex/_deps/googletest-src/googletest"

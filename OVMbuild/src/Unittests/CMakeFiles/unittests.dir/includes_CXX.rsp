@@ -1,0 +1,1 @@
+-IE:/OpenVolumeMesh/src -IE:/OpenVolumeMesh/build/src -isystem "E:/OpenVolumeMesh/build/_deps/googletest-src/googletest/include" -isystem "E:/OpenVolumeMesh/build/_deps/googletest-src/googletest"

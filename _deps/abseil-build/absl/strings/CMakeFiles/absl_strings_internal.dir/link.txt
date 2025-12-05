@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_strings_internal.a CMakeFiles/absl_strings_internal.dir/internal/ostringstream.cc.obj CMakeFiles/absl_strings_internal.dir/internal/utf8.cc.obj CMakeFiles/absl_strings_internal.dir/internal/escaping.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_strings_internal.a

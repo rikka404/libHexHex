@@ -1,0 +1,1 @@
+-IE:/libHexHex/src -IE:/libHexHex/external/OpenVolumeMesh/src -I"E:/libHexHex/_deps/ovm-build/src" -IE:/libHexHex/external/timekeeper/src -I"E:/libHexHex/_deps/timekeeper-build/src" -I"E:/libHexHex/_deps/json-src/include" -IE:/libHexHex/external/abseil -isystem "E:/libHexHex/_deps/googletest-src/googletest/include" -isystem "E:/libHexHex/_deps/googletest-src/googletest"

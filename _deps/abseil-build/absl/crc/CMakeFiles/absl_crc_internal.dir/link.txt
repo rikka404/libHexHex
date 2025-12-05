@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_crc_internal.a CMakeFiles/absl_crc_internal.dir/internal/crc.cc.obj CMakeFiles/absl_crc_internal.dir/internal/crc_x86_arm_combined.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_crc_internal.a

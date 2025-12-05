@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_log_internal_log_sink_set.a CMakeFiles/absl_log_internal_log_sink_set.dir/internal/log_sink_set.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_log_internal_log_sink_set.a

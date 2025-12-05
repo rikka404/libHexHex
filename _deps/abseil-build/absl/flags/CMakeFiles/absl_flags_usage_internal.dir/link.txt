@@ -1,0 +1,2 @@
+C:\Ddisk\mingw64\bin\ar.exe qc ..\..\..\..\build\lib\libabsl_flags_usage_internal.a CMakeFiles/absl_flags_usage_internal.dir/internal/usage.cc.obj
+C:\Ddisk\mingw64\bin\ranlib.exe ..\..\..\..\build\lib\libabsl_flags_usage_internal.a

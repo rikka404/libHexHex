@@ -1,0 +1,3 @@
+E:\CMake\bin\cmake.exe -E rm -f CMakeFiles\simple_mesh.dir/objects.a
+C:\Ddisk\mingw64\bin\ar.exe qc CMakeFiles\simple_mesh.dir/objects.a @CMakeFiles\simple_mesh.dir\objects1.rsp
+C:\Ddisk\mingw64\bin\c++.exe -Wa,-mbig-obj -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\simple_mesh.dir/objects.a -Wl,--no-whole-archive -o ..\Build\bin\simple_mesh.exe -Wl,--out-implib,..\Build\lib\libsimple_mesh.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\simple_mesh.dir\linkLibs.rsp
